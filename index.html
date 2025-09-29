@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distribuidora Nacional de Peças Honda & Toyota</title>
+    <meta name="description" content="Especializados em Honda e Toyota: +20.000 peças genuínas em estoque, envio rápido e procedência garantida.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="company-info">
+                    <span class="authorized">EMPRESA AUTORIZADA</span>
+                </div>
+                <div class="contact-info">
+                    <a href="https://wa.me/5511921418161" class="whatsapp-link" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        +55 11 92141-8161
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        DISTRIBUIDORA NACIONAL<br>
+                        <span class="brand-highlight">HONDA & TOYOTA</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Especializados em Honda e Toyota: +20.000 peças genuínas em estoque, 
+                        envio rápido e procedência garantida.
+                    </p>
+                    <div class="hero-features">
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Envio Imediato</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-certificate"></i>
+                            <span>Peças Originais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Até 4 dias úteis</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="cta-button">
+                        <i class="fas fa-calculator"></i>
+                        Solicitar Orçamento
+                    </a>
+                </div>
+                <div class="hero-image">
+                    <div class="car-showcase">
+                        <div class="car honda">
+                            <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&h=250&fit=crop&crop=center" alt="Honda">
+                            <div class="brand-logo">
+                                <span>HONDA</span>
+                            </div>
+                        </div>
+                        <div class="car toyota">
+                            <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=400&h=250&fit=crop&crop=center" alt="Toyota">
+                            <div class="brand-logo">
+                                <span>TOYOTA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Temos peças originais para TODOS os anos e modelos!</h2>
+                <p>Do Civic antigo ao novo, da SW4 antiga à nova só peça original direto da fábrica.</p>
+                <div class="guarantees">
+                    <div class="guarantee">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Apenas Peças Originais</h3>
+                        <p>Trabalhamos exclusivamente com peças originais de fábrica — nada de réplicas!</p>
+                    </div>
+                    <div class="guarantee">
+                        <i class="fas fa-truck"></i>
+                        <h3>Envio para Todo Brasil</h3>
+                        <p>Entrega rápida e segura para qualquer lugar do país em até 4 dias úteis.</p>
+                    </div>
+                    <div class="guarantee">
+                        <i class="fas fa-warehouse"></i>
+                        <h3>+20.000 Peças em Estoque</h3>
+                        <p>Grande variedade de peças disponíveis para pronta entrega.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicle Models Section -->
+    <section class="models">
+        <div class="container">
+            <h2>Peças para Todos os Modelos</h2>
+            <div class="models-grid">
+                <div class="model-card honda">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=300&h=200&fit=crop&crop=center" alt="Honda Civic">
+                    </div>
+                    <h3>Honda Civic</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Honda Civic')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=300&h=200&fit=crop&crop=center" alt="Toyota Corolla Cross">
+                    </div>
+                    <h3>Corolla Cross</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Corolla Cross')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=300&h=200&fit=crop&crop=center" alt="Toyota Yaris">
+                    </div>
+                    <h3>Toyota Yaris</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Yaris')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=300&h=200&fit=crop&crop=center" alt="Toyota Hilux">
+                    </div>
+                    <h3>Toyota Hilux</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Hilux')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=300&h=200&fit=crop&crop=center" alt="Toyota Etios">
+                    </div>
+                    <h3>Toyota Etios</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Etios')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=300&h=200&fit=crop&crop=center" alt="Toyota Corolla">
+                    </div>
+                    <h3>Toyota Corolla</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Corolla')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card honda">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=300&h=200&fit=crop&crop=center" alt="Honda Accord">
+                    </div>
+                    <h3>Honda Accord</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Honda Accord')">Solicitar Orçamento</button>
+                </div>
+                <div class="model-card toyota">
+                    <div class="model-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=300&h=200&fit=crop&crop=center" alt="Toyota Camry">
+                    </div>
+                    <h3>Toyota Camry</h3>
+                    <button class="quote-btn" onclick="openQuoteModal('Toyota Camry')">Solicitar Orçamento</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parts Categories Section -->
+    <section class="parts-categories">
+        <div class="container">
+            <h2>Categorias de Peças Disponíveis</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Sistema de Embreagem</h3>
+                    <ul>
+                        <li>Embreagem completa</li>
+                        <li>Kit de embreagem</li>
+                        <li>Embreagem hidráulica</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Sistema de Embreagem')">Solicitar Orçamento</button>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Suspensão e Amortecedores</h3>
+                    <ul>
+                        <li>Amortecedores dianteiros</li>
+                        <li>Amortecedores traseiros</li>
+                        <li>Bandejas e buchas</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Suspensão e Amortecedores')">Solicitar Orçamento</button>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-stop-circle"></i>
+                    </div>
+                    <h3>Sistema de Freios</h3>
+                    <ul>
+                        <li>Discos de freio</li>
+                        <li>Pastilhas de freio</li>
+                        <li>Pinças de freio</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Sistema de Freios')">Solicitar Orçamento</button>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h3>Sistema de Arrefecimento</h3>
+                    <ul>
+                        <li>Radiadores</li>
+                        <li>Bombas d'água</li>
+                        <li>Ventoinhas</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Sistema de Arrefecimento')">Solicitar Orçamento</button>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Sistema Elétrico</h3>
+                    <ul>
+                        <li>Alternadores</li>
+                        <li>Motores de arranque</li>
+                        <li>Bobinas e sensores</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Sistema Elétrico')">Solicitar Orçamento</button>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>Centrais Multimídia</h3>
+                    <ul>
+                        <li>Centrais originais</li>
+                        <li>Sistemas de navegação</li>
+                        <li>Conectividade</li>
+                    </ul>
+                    <button class="quote-btn" onclick="openQuoteModal('Centrais Multimídia')">Solicitar Orçamento</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Não encontrou a peça que você procura?</h2>
+                <p>Contamos com mais de 20 mil peças em estoque. Fale com a nossa equipe e encontraremos a peça certa para o seu veículo!</p>
+                <div class="contact-methods">
+                    <a href="https://wa.me/5511921418161" class="contact-method whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>+55 11 92141-8161</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Distribuidora Nacional de Peças Honda & Toyota</h3>
+                    <p>CNPJ: 49.818.423/0001-02</p>
+                    <p>Todos os direitos são reservados Navarro Distribuidora de Auto Peças LTDA</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <a href="https://wa.me/5511921418161" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        +55 11 92141-8161
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Solicitar Orçamento</h2>
+            <p id="modalText">Clique no botão abaixo para solicitar um orçamento via WhatsApp:</p>
+            <a id="whatsappLink" href="#" class="cta-button" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                Enviar mensagem no WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
